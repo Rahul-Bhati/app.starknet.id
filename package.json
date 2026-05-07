@@ -27,7 +27,7 @@
     "@starknet-react/core": "^3.6.2",
     "@vercel/analytics": "^0.1.5",
     "@walnuthq/sdk": "^1.1.10",
-    "axios": "^1.4.0",
+    "axios": "^1.15.2",
     "big.js": "^6.2.2",
     "bn.js": "^5.2.1",
     "dotenv": "^16.3.1",
